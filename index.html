@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticiero de Última Hora: ¡Feliz Cumpleaños!</title>
+    <!-- Fuentes Modernas -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar tipo Noticiero -->
+    <header class="news-ticker">
+        <div class="ticker-wrap">
+            <div class="ticker-move">
+                <span class="ticker-item">🔴 ÚLTIMA HORA: EL INGENIERO MÁS GUAPO ESTÁ DE CUMPLEAÑOS</span>
+                <span class="ticker-item">BREAKING NEWS: CELEBRANDO A UN EXPERTO EN DATOS Y DISEÑO</span>
+                <span class="ticker-item">REPORTE ESPECIAL: EL AMOR DE MI VIDA CUMPLE UN AÑO MÁS</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="glass-section">
+            <div class="hero-content">
+                <h1 class="animated-title">
+                    <span class="word">¡FELIZ</span> 
+                    <span class="word highlight">CUMPLEAÑOS!</span>
+                </h1>
+                <p class="subtitle">Transmisión en vivo desde mi corazón para ti.</p>
+                <div class="bear-container">
+                    <!-- Osito con CSS y un poco de HTML -->
+                    <div class="bear">
+                        <div class="ear left"></div>
+                        <div class="ear right"></div>
+                        <div class="face">
+                            <div class="eye left"></div>
+                            <div class="eye right"></div>
+                            <div class="nose"></div>
+                            <div class="mouth"></div>
+                        </div>
+                    </div>
+                </div>
+                <button id="confetti-btn" class="glow-on-hover">¡Lanzar Confeti!</button>
+            </div>
+        </section>
+
+        <!-- Perfil Profesional -->
+        <section id="careers">
+            <h2 class="section-title">El Protagonista de la Noticia</h2>
+            <div class="cards-container">
+                <!-- UX/UI (Favorito) -->
+                <div class="card favorite">
+                    <div class="card-icon">🎨</div>
+                    <h3>UX / UI</h3>
+                    <p>Su mayor pasión. Diseñando experiencias increíbles y enamorando a los usuarios (y a mí).</p>
+                    <div class="progress-bar"><div class="fill" style="width: 100%;"></div></div>
+                </div>
+                <!-- Data Science -->
+                <div class="card favorite">
+                    <div class="card-icon">📊</div>
+                    <h3>Ciencia de Datos</h3>
+                    <p>Ingeniero brillante. Analizando datos con la misma precisión con la que se robó mi corazón.</p>
+                    <div class="progress-bar"><div class="fill" style="width: 100%;"></div></div>
+                </div>
+                <!-- Ambiental -->
+                <div class="card">
+                    <div class="card-icon">🌿</div>
+                    <h3>Ambiental</h3>
+                    <p>Cuidando el mundo para que tengamos un hermoso lugar donde vivir nuestro amor.</p>
+                </div>
+                <!-- Project Management -->
+                <div class="card">
+                    <div class="card-icon">📋</div>
+                    <h3>Project Management</h3>
+                    <p>Líder nato. Organizando proyectos al éxito.</p>
+                </div>
+                <!-- Marketing -->
+                <div class="card">
+                    <div class="card-icon">📈</div>
+                    <h3>Marketing</h3>
+                    <p>Estrategia y visión. Sabe cómo vender ideas brillantes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Razones por las que lo ama -->
+        <section id="reasons" class="glass-section">
+            <h2 class="section-title">Reportaje Exclusivo: ¿Por qué te amo?</h2>
+            <div class="reasons-list">
+                <div class="reason-item">Porque me inspiras todos los días con tu dedicación al estudio.</div>
+                <div class="reason-item">Por tu increíble mente de ingeniero y tu creatividad para el diseño UX/UI.</div>
+                <div class="reason-item">Por tu sonrisa y la forma en la que me haces sentir única.</div>
+                <div class="reason-item">Porque eres mi equipo perfecto en este proyecto llamado vida.</div>
+            </div>
+        </section>
+
+        <!-- Galería de Fotos (Interactiva) -->
+        <section id="gallery">
+            <h2 class="section-title">Archivo Fotográfico</h2>
+            <p class="gallery-desc">Sube nuestras mejores fotos aquí. ¡Serán la portada de las noticias de hoy!</p>
+            
+            <div class="upload-container">
+                <input type="file" id="image-upload" accept="image/*" multiple hidden>
+                <label for="image-upload" class="upload-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                    Subir Fotos Nuestras
+                </label>
+            </div>
+
+            <div id="photo-grid" class="photo-grid">
+                <!-- Las imágenes subidas aparecerán aquí -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Transmisión finalizada. Te amo muchísimo. Felices Cumpleaños. ❤️</p>
+    </footer>
+
+    <!-- Librería de Confeti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
